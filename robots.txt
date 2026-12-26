@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://starrynights7654.github.io/starry-tools/sitemap.xml
